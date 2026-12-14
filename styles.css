@@ -110,6 +110,9 @@ h1{font-size:clamp(18px,5.95vw,68px);line-height:1.14;letter-spacing:-.055em;fon
 .person{flex:0 0 var(--person-width);display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;border:1px solid #e3e9df;border-radius:13px;padding:26px 12px 25px;background:#fff}
 .portrait{width:132px;height:132px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;margin-bottom:17px;background:#eaf1e4;border:5px solid white;outline:2px solid #ffd23b;outline-offset:1px}
 .portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.portrait .portrait-ma-haokai{object-position:center 14%}
+.portrait .portrait-liang{object-position:center top;transform:translateX(-7%) scale(1.73);transform-origin:center 5%}
+.portrait .portrait-chang{object-position:center top}
 .initials{font-family:var(--display);font-size:31px;font-weight:800;letter-spacing:-.04em;color:#397547}
 .person h3{font-size:17px;letter-spacing:-.025em;line-height:1.45;margin-bottom:6px;white-space:nowrap}
 .person h3 a{color:var(--ink);text-decoration:none}
