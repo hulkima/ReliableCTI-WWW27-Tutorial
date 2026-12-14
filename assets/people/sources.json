@@ -1,5 +1,4 @@
 {
-  "verified_on": "2026-10-16",
   "organizers": [
     {
       "name": "Haokai Ma",
@@ -7,11 +6,12 @@
       "role": "Postdoctoral Research Fellow",
       "profile": "https://hulkima.github.io/",
       "image_url": "https://hulkima.github.io/files/hulki_profile_serious.JPG",
-      "filename": "haokai-ma.jpg",
-      "local_path": "outputs/tutorial-homepage/assets/people/haokai-ma.jpg",
+      "filename": "hulki_profile_serious.JPG",
       "content_type": "image/jpeg",
       "bytes": 4380980,
-      "web_asset": "assets/people/haokai-ma.webp"
+      "web_asset": "assets/people/haokai-ma.webp",
+      "source_sha256": "5fc244cb16760706d4d6b87fe78adef69629f8142aa3506f58c28e4cff4eb061",
+      "verified_on": "2026-12-14"
     },
     {
       "name": "Yuhan Meng",
@@ -36,12 +36,13 @@
       "affiliation": "Singapore Management University",
       "role": "Assistant Professor",
       "profile": "https://mysbupt.github.io/",
-      "image_url": "https://mysbupt.github.io/image/profile.png",
-      "filename": "yunshan-ma.png",
-      "local_path": "outputs/tutorial-homepage/assets/people/yunshan-ma.png",
-      "content_type": "image/png",
+      "image_url": "https://mysbupt.github.io/assets/img/profile.png",
+      "filename": "profile.png",
+      "content_type": "image/jpeg",
       "bytes": 1366093,
-      "web_asset": "assets/people/yunshan-ma.webp"
+      "web_asset": "assets/people/yunshan-ma.webp",
+      "source_sha256": "92129d01c8f39bef50c4c307bb551492d9fc8f980e517203f70089b59f39d877",
+      "verified_on": "2026-12-14"
     },
     {
       "name": "Ding Li",
@@ -49,36 +50,38 @@
       "role": "Assistant Professor",
       "profile": "https://marapapman.github.io/",
       "image_url": "https://marapapman.github.io/images/prof_pic.jpg",
-      "filename": "ding-li.jpg",
-      "note": "Participation marked TBD in supplied proposal. Role corroborated at https://www.ai.pku.edu.cn/en/info/1458/2025.htm",
-      "local_path": "outputs/tutorial-homepage/assets/people/ding-li.jpg",
+      "filename": "prof_pic.jpg",
       "content_type": "image/jpeg",
       "bytes": 636321,
-      "web_asset": "assets/people/ding-li.webp"
+      "web_asset": "assets/people/ding-li.webp",
+      "source_sha256": "5ad4e792889ee63a46869921adca874d092e07fed9be68d3daf0f8150ef092d5",
+      "verified_on": "2026-12-14"
     },
     {
       "name": "Zhenkai Liang",
       "affiliation": "National University of Singapore",
       "role": "Associate Professor",
-      "profile": "https://www.comp.nus.edu.sg/cs/people/liangzk/",
-      "image_url": "https://www.comp.nus.edu.sg/~sochr/www/stfphotos/liangzk.jpg",
-      "filename": "zhenkai-liang.jpg",
-      "local_path": "outputs/tutorial-homepage/assets/people/zhenkai-liang.jpg",
+      "profile": "https://www.comp.nus.edu.sg/~liangzk/",
+      "image_url": "https://www.comp.nus.edu.sg/~liangzk/images/liangzk20.jpg",
+      "filename": "liangzk20.jpg",
       "content_type": "image/jpeg",
-      "bytes": 116583,
-      "web_asset": "assets/people/zhenkai-liang.webp"
+      "bytes": 285899,
+      "web_asset": "assets/people/zhenkai-liang.webp",
+      "source_sha256": "4a6eac9f45190666a919b3db201a5769c2d4fda117ce5db90655149bbfe04250",
+      "verified_on": "2026-12-14"
     },
     {
       "name": "Ee-Chien Chang",
       "affiliation": "National University of Singapore",
       "role": "Associate Professor",
-      "profile": "https://www.comp.nus.edu.sg/cs/people/changec/",
-      "image_url": "https://www.comp.nus.edu.sg/~sochr/www/stfphotos/changec.jpg",
-      "filename": "ee-chien-chang.jpg",
-      "local_path": "outputs/tutorial-homepage/assets/people/ee-chien-chang.jpg",
+      "profile": "https://www.comp.nus.edu.sg/~changec/",
+      "image_url": "https://www.comp.nus.edu.sg/~changec/image/me3.jpg",
+      "filename": "me3.jpg",
       "content_type": "image/jpeg",
-      "bytes": 118044,
-      "web_asset": "assets/people/ee-chien-chang.webp"
+      "bytes": 52719,
+      "web_asset": "assets/people/ee-chien-chang.webp",
+      "source_sha256": "b2935d2078164f81764247d95efd70dad01aef6adc5d60b20e8904614e8f5a79",
+      "verified_on": "2026-12-14"
     }
   ]
 }
