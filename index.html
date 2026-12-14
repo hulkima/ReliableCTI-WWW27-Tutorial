@@ -19,9 +19,9 @@
       type="font/woff2"
       crossorigin
     >
-    <link rel="stylesheet" href="styles.css?v=type-1215b">
-    <link rel="stylesheet" href="animation.css?v=type-1215b">
-    <script src="site.js?v=type-1215b" defer></script>
+    <link rel="stylesheet" href="styles.css?v=web-1215c">
+    <link rel="stylesheet" href="animation.css?v=web-1215c">
+    <script src="site.js?v=web-1215c" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -67,8 +67,12 @@
               <p class="hero-subtitle">Reliable Cyber Defense with Large Language <br>Models and Web Threat Intelligence</p>
               <dl class="event-meta">
                 <div>
+                  <dt>Tutorial days</dt>
+                  <dd>10–11 May 2027</dd>
+                </div>
+                <div>
                   <dt>Conference</dt>
-                  <dd>10–14 May 2027<span>Tutorial days, 10–11 May</span></dd>
+                  <dd>10–14 May 2027</dd>
                 </div>
                 <div>
                   <dt>Location</dt>
@@ -76,84 +80,207 @@
                 </div>
                 <div>
                   <dt>Format</dt>
-                  <dd>3 hours<span>Lectures, a <a href="https://sysevolve.pku.edu.cn/" target="_blank" rel="noopener noreferrer">SysEvolve</a> demo and Q&amp;A</span></dd>
+                  <dd>3 hours<span>Lectures, a <a href="https://sysevolve.pku.edu.cn/en/" target="_blank" rel="noopener noreferrer">SysEvolve</a> demo and Q&amp;A</span></dd>
                 </div>
               </dl>
             </div>
 
-            <!-- 04. Four stages of the report-to-defense process -->
-            <figure class="threat-visual" data-paused="false" aria-labelledby="threat-caption">
-              <figcaption id="threat-caption" class="visually-hidden">Web reports supply the evidence for an attack graph. A scenario derived from that evidence can then be tested and its outcome verified in a cyber range.</figcaption>
-              <svg class="threat-illustration" viewBox="0 0 560 346" aria-hidden="true" fill="none" stroke-linejoin="round" stroke-linecap="round">
-                <defs>
-                  <pattern id="hatch" width="5" height="5" patternTransform="rotate(36)" patternUnits="userSpaceOnUse">
-                    <path d="M1 0V5" stroke="currentColor" stroke-width="1.35"/>
-                  </pattern>
-                  <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse">
-                    <circle cx="1.25" cy="1.25" r=".85" fill="currentColor"/>
-                    <circle cx="3.75" cy="3.75" r=".85" fill="currentColor"/>
-                  </pattern>
-                  <g id="sheet" stroke="currentColor" stroke-width="2">
-                    <path d="M-48 -59H21L48 -33V58H-48Z" fill="var(--page)"/>
-                    <path d="M21 -59V-33H48" fill="var(--mint)"/>
+            <!-- 04. Web report, attack graph, scenario and range -->
+            <figure class="threat-visual" data-paused="false" aria-label="Animated tutorial workflow">
+              <button class="animation-toggle" type="button" aria-pressed="false" hidden>
+                Pause animation
+              </button>
+              <svg
+                viewBox="0 0 640 470"
+                class="threat-illustration"
+                role="img"
+                aria-labelledby="threat-title threat-description"
+              >
+                <title id="threat-title">From Web evidence to verified cyber defense</title>
+                <desc id="threat-description">Highlighted evidence in a Web threat report connects to an attack graph, becomes a reproducible scenario, and ends with an attack replay, a deployed defense, and a verified outcome. The illustration repeats in an eight-second sequence.</desc>
+                <!-- 1. the report -->
+                <text x="20" y="56" class="ill-label" textLength="201" lengthAdjust="spacingAndGlyphs">Web threat report</text>
+                <g class="ill-sheet">
+                  <rect x="20" y="70" width="200" height="280" rx="12" fill="#FFFFFF"/>
+                  <path d="M20 82a12 12 0 0 1 12-12h176a12 12 0 0 1 12 12v24H20z" fill="#edf5ed"/>
+                  <circle cx="40" cy="88" r="6" fill="#23613f"/>
+                  <rect x="54" y="84" width="96" height="8" rx="4" fill="#23613f"/>
+                  <rect x="160" y="84" width="40" height="8" rx="4" fill="#a6c4ab"/>
+                  <g fill="#d7e2da">
+                    <rect x="38" y="124" width="164" height="7" rx="3.5"/>
+                    <rect x="38" y="142" width="150" height="7" rx="3.5"/>
+                    <rect x="38" y="160" width="160" height="7" rx="3.5"/>
+                    <rect x="38" y="178" width="120" height="7" rx="3.5"/>
+                    <rect x="38" y="196" width="158" height="7" rx="3.5"/>
+                    <rect x="38" y="214" width="140" height="7" rx="3.5"/>
+                    <rect x="38" y="232" width="164" height="7" rx="3.5"/>
+                    <rect x="38" y="250" width="110" height="7" rx="3.5"/>
+                    <rect x="38" y="268" width="150" height="7" rx="3.5"/>
+                    <rect x="38" y="286" width="96" height="7" rx="3.5"/>
+                    <rect x="38" y="304" width="140" height="7" rx="3.5"/>
+                    <rect x="38" y="322" width="126" height="7" rx="3.5"/>
                   </g>
-                  <g id="layer" stroke="currentColor" stroke-width="2">
-                    <path d="M-81 0V9L0 46 81 9V0Z" fill="var(--page)"/>
-                    <path d="M0 37V46L81 9V0Z" fill="url(#hatch)"/>
-                    <path d="M0 -37 81 0 0 37 -81 0Z" fill="var(--mint)"/>
-                    <path d="M-61 2L0 -26 62 2M-31 -12L29 15M-1 -24L56 2M-58 0L0 27 59 0M-31 15L28 -12M-3 27L56 0" stroke-width="1" opacity=".65"/>
+                  <g
+                    fill="#FFD84D"
+                    class="ill-hl fade animation-target"
+                    style="animation-name:threat-sequence-1"
+                  >
+                    <rect x="68" y="138" width="86" height="15" rx="2"/>
+                    <rect x="34" y="192" width="102" height="15" rx="2"/>
+                    <rect x="82" y="246" width="68" height="15" rx="2"/>
+                    <rect x="34" y="300" width="80" height="15" rx="2"/>
                   </g>
-                  <path id="journey" d="M185 101C235 101 254 87 296 90 L353 49 432 78 383 121 466 152C529 176 554 266 479 266L321 266C293 266 279 252 248 252H197"/>
-                </defs>
-                <!-- The constant ink lines retain the complete figure while the accent travels. -->
-                <g stroke="currentColor" stroke-width="2">
-                  <path d="M172 101C235 101 254 87 296 90 M466 152C529 176 554 266 479 266 M321 266C293 266 279 252 248 252H197" stroke-dasharray="4 7"/>
-                  <path d="M279 84L296 90 282 99M489 255L477 266 492 273M213 244L197 252 213 260"/>
                 </g>
-                <!-- Report and highlighted source passages. -->
-                <g transform="translate(135 106) rotate(-10)">
-                  <path d="M-65 -50H16L44 -20V68H-65Z" fill="url(#hatch)"/>
-                  <use href="#sheet" transform="translate(-9 0) rotate(-5)"/>
-                  <use href="#sheet"/>
-                  <path stroke="currentColor" stroke-width="6" d="M-33 -39H5"/>
-                  <path class="ink-focus" pathLength="1" stroke="var(--gold)" stroke-width="10" stroke-linecap="square" d="M-22 -5H32M-32 25H3"/>
-                  <path stroke="currentColor" stroke-width="2" d="M-34 -20H7M-34 -5H34M-34 5H34M-34 15H8M-34 25H34M-34 35H28M-34 45H5"/>
+                <!-- trace lines: evidence to graph nodes -->
+                <g class="ill-trace fade animation-target" style="animation-name:threat-sequence-2">
+                  <path d="M154 145 C 220 145, 250 128, 306 128"/>
+                  <path d="M136 199 C 230 199, 300 212, 388 212"/>
+                  <path d="M150 253 C 300 253, 470 262, 548 262"/>
                 </g>
-                <!-- Evidence graph. -->
-                <g stroke="currentColor" stroke-width="2">
-                  <path d="M296 90L353 49 432 78 466 152 383 121 296 90M353 49L383 121 432 78 503 59M503 59L466 152"/>
-                  <path d="M296 90L342 172 383 121M342 172L466 152" stroke-dasharray="3 6"/>
-                  <g fill="var(--page)">
-                    <circle cx="296" cy="90" r="10"/><circle cx="432" cy="78" r="12"/>
-                    <circle cx="342" cy="172" r="8"/><circle cx="503" cy="59" r="7"/>
+                <!-- 2. the attack graph -->
+                <g class="ill-edges">
+                  <path
+                    class="draw animation-target"
+                    style="animation-name:threat-sequence-3"
+                    pathLength="1"
+                    d="M318 128 L430 92"
+                  />
+                  <path
+                    class="draw animation-target"
+                    style="animation-name:threat-sequence-4"
+                    pathLength="1"
+                    d="M318 128 L400 212"
+                  />
+                  <path
+                    class="draw animation-target"
+                    style="animation-name:threat-sequence-5"
+                    pathLength="1"
+                    d="M430 92 L530 170"
+                  />
+                  <path
+                    class="draw animation-target"
+                    style="animation-name:threat-sequence-6"
+                    pathLength="1"
+                    d="M400 212 L530 170"
+                  />
+                  <path
+                    class="draw animation-target"
+                    style="animation-name:threat-sequence-7"
+                    pathLength="1"
+                    d="M530 170 L560 262"
+                  />
+                </g>
+                <g class="ill-conf fade animation-target" style="animation-name:threat-sequence-8">
+                  <rect x="347" y="96" width="54" height="28" rx="14"/>
+                  <text x="374" y="116.5">0.93</text>
+                  <rect x="438" y="177" width="54" height="28" rx="14"/>
+                  <text x="465" y="197.5">0.78</text>
+                  <rect x="518" y="202" width="54" height="28" rx="14"/>
+                  <text x="545" y="222.5">0.86</text>
+                </g>
+                <g class="ill-nodes">
+                  <circle cx="318" cy="128" r="11"/>
+                  <circle cx="318" cy="128" r="4.5" class="core"/>
+                  <circle cx="430" cy="92"  r="11"/>
+                  <circle cx="430" cy="92"  r="4.5" class="core"/>
+                  <circle cx="400" cy="212" r="11"/>
+                  <circle cx="400" cy="212" r="4.5" class="core"/>
+                  <circle cx="530" cy="170" r="11"/>
+                  <circle cx="530" cy="170" r="4.5" class="core"/>
+                  <circle cx="560" cy="262" r="11"/>
+                  <circle cx="560" cy="262" r="4.5" class="core"/>
+                </g>
+                <g class="ill-node-label">
+                  <text x="290" y="93" text-anchor="middle" textLength="110" lengthAdjust="spacingAndGlyphs">Initial access</text>
+                  <text x="424" y="68"  text-anchor="middle">Execution</text>
+                  <text x="383" y="240" text-anchor="end">Persistence</text>
+                  <text x="548" y="112" text-anchor="middle">Lateral <tspan x="548" y="135">movement</tspan></text>
+                  <text x="560" y="292" text-anchor="middle">Exfiltration</text>
+                </g>
+                <!-- 3. scenario spec -->
+                <path
+                  class="ill-flow draw animation-target"
+                  style="animation-name:threat-sequence-9"
+                  pathLength="1"
+                  d="M400 225 L400 319"
+                />
+                <path
+                  class="ill-arrow fade animation-target"
+                  style="animation-name:threat-sequence-10"
+                  d="M393 317 L400 328 L407 317 Z"
+                />
+                <g class="ill-spec" transform="translate(-22 0)">
+                  <rect x="250" y="332" width="182" height="112" rx="12"/>
+                  <text x="266" y="356" class="ill-code">scenario.yaml</text>
+                  <g class="k">
+                    <rect x="266" y="370" width="42" height="7" rx="3.5"/>
+                    <rect x="266" y="388" width="34" height="7" rx="3.5"/>
+                    <rect x="266" y="406" width="46" height="7" rx="3.5"/>
+                    <rect x="266" y="424" width="30" height="7" rx="3.5"/>
                   </g>
-                  <g fill="currentColor"><circle cx="353" cy="49" r="10"/><circle cx="466" cy="152" r="9"/></g>
-                  <circle cx="383" cy="121" r="19" fill="url(#dots)" stroke="none"/>
-                  <circle class="ink-node" cx="383" cy="121" r="12" fill="var(--gold)"/>
+                  <g class="v fade animation-target" style="animation-name:threat-sequence-11">
+                    <rect x="318" y="370" width="84" height="7" rx="3.5"/>
+                    <rect x="318" y="388" width="62" height="7" rx="3.5"/>
+                    <rect x="318" y="406" width="88" height="7" rx="3.5"/>
+                    <rect x="318" y="424" width="54" height="7" rx="3.5"/>
+                  </g>
                 </g>
-                <!-- A stack of independently specified range layers. -->
-                <g transform="translate(403 258)">
-                  <path d="M-93 27L-8 68 77 30 -7 -10Z" fill="url(#dots)"/>
-                  <use href="#layer" y="17"/><use href="#layer" y="-10"/><use href="#layer" class="ink-layer" y="-37"/>
-                  <path class="ink-layer" d="M-21 -37L0 -47 21 -37 0 -27Z" fill="var(--gold)" stroke="currentColor" stroke-width="2"/>
+                <!-- 4. range -->
+                <path
+                  class="ill-flow draw animation-target"
+                  style="animation-name:threat-sequence-12"
+                  pathLength="1"
+                  d="M411 388 L420 388"
+                />
+                <path
+                  class="ill-arrow fade animation-target"
+                  style="animation-name:threat-sequence-13"
+                  d="M418 381 L428 388 L418 395 Z"
+                />
+                <g class="ill-range" transform="translate(-15 0)">
+                  <rect x="446" y="332" width="201" height="112" rx="12" class="card"/>
+                  <circle cx="464" cy="350" r="3.5"/>
+                  <circle cx="476" cy="350" r="3.5"/>
+                  <circle cx="488" cy="350" r="3.5"/>
+                  <text x="630" y="356" text-anchor="end" class="ill-code">range</text>
+                  <g class="ill-check fade animation-target" style="animation-name:threat-sequence-14">
+                    <circle cx="468" cy="380" r="8"/>
+                    <path d="M464 380 l3 3 l5 -6"/>
+                  </g>
+                  <g class="ill-check fade animation-target" style="animation-name:threat-sequence-15">
+                    <circle cx="468" cy="404" r="8"/>
+                    <path d="M464 404 l3 3 l5 -6"/>
+                  </g>
+                  <g class="ill-check fade animation-target" style="animation-name:threat-sequence-16">
+                    <circle cx="468" cy="428" r="8"/>
+                    <path d="M464 428 l3 3 l5 -6"/>
+                  </g>
+                  <text x="483" y="386" class="ill-row" textLength="130" lengthAdjust="spacingAndGlyphs">Attack replayed</text>
+                  <text x="483" y="410" class="ill-row" textLength="148" lengthAdjust="spacingAndGlyphs">Defense deployed</text>
+                  <text x="483" y="434" class="ill-row" textLength="143" lengthAdjust="spacingAndGlyphs">Outcome verified</text>
                 </g>
-                <!-- The observed outcome. -->
-                <g transform="translate(139 253) rotate(8)">
-                  <circle cx="-8" cy="5" r="51" fill="url(#hatch)"/>
-                  <circle r="51" fill="var(--page)" stroke="currentColor" stroke-width="2.5"/>
-                  <circle r="44" stroke="currentColor" stroke-width="1.4" stroke-dasharray="1 4"/>
-                  <path d="M0 -33Q10 -26 29 -25L27 0Q25 19 0 34Q-25 19 -27 0L-29 -25Q-10 -26 0 -33Z" fill="var(--mint)" stroke="currentColor" stroke-width="2"/>
-                  <path class="ink-check" pathLength="1" d="M-14 0L-3 11 14 -13" stroke="currentColor" stroke-width="5"/>
+                <!-- stage badges -->
+                <g class="ill-badge fade animation-target" style="animation-name:threat-sequence-17">
+                  <circle cx="238" cy="172" r="14"/>
+                  <text x="238" y="178" class="n">1</text>
+                  <text x="259" y="178" textLength="84" lengthAdjust="spacingAndGlyphs">Traceable</text>
                 </g>
-                <circle class="travel" r="7" fill="var(--gold)" stroke="currentColor" stroke-width="1.5">
-                  <animateMotion dur="8s" repeatCount="indefinite" keyPoints="0;0;.18;.53;.78;.96;1;1" keyTimes="0;.11;.24;.41;.60;.74;.80;1" calcMode="linear"><mpath href="#journey"/></animateMotion>
-                </circle>
+                <g class="ill-badge fade animation-target" style="animation-name:threat-sequence-18">
+                  <circle cx="486" cy="40" r="14"/>
+                  <text x="486" y="46" class="n">2</text>
+                  <text x="507" y="46">Faithful</text>
+                </g>
+                <g class="ill-badge fade animation-target" style="animation-name:threat-sequence-19">
+                  <circle cx="243" cy="310" r="14"/>
+                  <text x="243" y="316" class="n">3</text>
+                  <text x="264" y="316" textLength="117" lengthAdjust="spacingAndGlyphs">Reproducible</text>
+                </g>
+                <g class="ill-badge fade animation-target" style="animation-name:threat-sequence-20">
+                  <circle cx="446" cy="310" r="14"/>
+                  <text x="446" y="316" class="n">4</text>
+                  <text x="467" y="316">Verifiable</text>
+                </g>
               </svg>
-              <span class="caption trace" aria-hidden="true">Traceable</span>
-              <span class="caption reason" aria-hidden="true">Faithful</span>
-              <span class="caption replay" aria-hidden="true">Reproducible</span>
-              <span class="caption verify" aria-hidden="true">Verifiable</span>
-              <button class="animation-toggle" type="button" aria-pressed="false" hidden>Pause animation</button>
             </figure>
           </div>
 
@@ -207,20 +334,14 @@
           </div>
           <div class="reading-copy">
             <p>
-              Vendor blogs, security advisories and social media posts are major sources of
-              cyber threat intelligence (CTI). When reports disagree, a large language model
-              (LLM) may confidently describe an attack step that no source supports. If that
-              step enters a detection rule, analysts may face false alarms or miss an intrusion.
-              How can defenders tell which claims they can rely on?
+              A Web search for a data breach returns a vendor advisory, three security blogs and dozens of social media posts.
+              Every page claims that attackers accessed a database, but all may cite the same preliminary report.
+              How can a large language model (LLM) tell whether independent sources confirm the claim?
             </p>
             <p>
-              This tutorial follows a reported campaign from the Web to a cyber range, a controlled
-              environment for testing defenses. We examine traceability and faithfulness by linking
-              attack steps to their sources and checking whether the evidence supports an LLM’s
-              conclusions. We then turn to reproducibility and verifiability. What details would
-              another team need to reproduce the scenario? Which system events would confirm that
-              a defense worked? We compare methods and benchmarks at each stage and demonstrate
-              the full process in SysEvolve.
+              This tutorial connects <strong>Web information retrieval</strong> with cyber threat intelligence (CTI).
+              We trace each reported attack step to its source and examine how an LLM should revise its conclusions when a vendor updates an advisory.
+              We then show how to specify a reproducible scenario from incomplete Web reports. In a controlled SysEvolve demonstration, we use system logs to verify whether a defense blocked access to the database.
             </p>
           </div>
         </section>
@@ -234,35 +355,30 @@
             <ol class="stages">
               <li class="stage">
                 <h3>Traceable attack representations</h3>
-                <p>When two Web reports disagree, which details belong in the attack graph?
-                  We trace each step to a passage or image and distinguish reported facts from inferences.</p>
+                <p>Which passage or image supports each step in an attack graph?
+                  We trace claims across Web pages and check whether reports cite a common source.</p>
               </li>
               <li class="stage">
                 <h3>Faithful reasoning over threat knowledge</h3>
-                <p>When should an LLM answer, seek more evidence or abstain?
-                  We examine whether the model understands how attack steps depend on each other
-                  and whether its confidence matches the evidence.</p>
+                <p>When should an LLM answer, search again or abstain?
+                  We test its grasp of attack sequences and whether its confidence tracks accuracy.</p>
               </li>
               <li class="stage">
                 <h3>Reproducible attack scenario specifications</h3>
-                <p>Could another team reproduce the scenario on a different testbed?
-                  We identify the required conditions and separate what the reports specify
-                  from what the team must assume.</p>
+                <p>What would another team need to reproduce the scenario?
+                  We separate the conditions stated in Web reports from assumptions about the test environment.</p>
               </li>
               <li class="stage">
-                <h3>Verifiable attack–defense co-evolution</h3>
-                <p>How can we tell whether either agent improved?
-                  We use system telemetry to check each outcome and compare performance
-                  across rounds against new opponents.</p>
+                <h3>Verifiable <span style="white-space:nowrap">attack–defense</span> co-evolution</h3>
+                <p>Did either agent improve? We check each outcome against system telemetry and test whether gains persist against new opponents.</p>
               </li>
             </ol>
             <div class="demo-copy">
               <h3>Integrated demonstration</h3>
-              <p>What if one agent reports accessing a database while the other claims it blocked the
-                same request? In <a href="https://sysevolve.pku.edu.cn/" target="_blank" rel="noopener noreferrer">SysEvolve</a>,
-                SysSpear replays a reported campaign and SysArmor monitors it. SysField uses system
-                telemetry to check the two claims independently. We then examine whether improvements
-                persist against new opponents.</p>
+              <p>One agent reports reaching the database. The other says it blocked the request.
+                In <a href="https://sysevolve.pku.edu.cn/en/" target="_blank" rel="noopener noreferrer">SysEvolve</a>,
+                SysSpear replays the incident described on the Web, SysArmor monitors it
+                and SysField checks both claims against system logs.</p>
             </div>
           </div>
         </section>
@@ -275,8 +391,8 @@
             <section class="audience-copy" aria-labelledby="audience-title">
               <h2 id="audience-title">Target audience</h2>
               <p>
-                This tutorial is for researchers, graduate students and practitioners in Web information
-                retrieval, natural language processing and cybersecurity who use LLMs to analyze Web threat reports.
+                This tutorial is for researchers, graduate students and practitioners in Web information retrieval,
+                natural language processing and cybersecurity who want to assess the reliability of threat intelligence drawn from the Web.
               </p>
             </section>
 
@@ -284,7 +400,7 @@
             <section class="prerequisites-copy" aria-labelledby="prerequisites-title">
               <h2 id="prerequisites-title">Prerequisites</h2>
               <p>
-                We assume basic familiarity with LLMs and introduce the security concepts needed to follow the examples.
+                We assume basic familiarity with LLMs and introduce the security concepts as we go.
               </p>
             </section>
           </div>
@@ -293,18 +409,10 @@
           <div class="outcome-copy">
             <h2>What you will learn</h2>
             <ul>
-              <li>
-                <p>Build attack representations grounded in evidence from multiple Web sources.</p>
-              </li>
-              <li>
-                <p>Check whether an LLM’s conclusions and confidence match the evidence.</p>
-              </li>
-              <li>
-                <p>Identify the assumptions needed to reproduce a reported scenario.</p>
-              </li>
-              <li>
-                <p>Use system telemetry to verify attack and defense outcomes.</p>
-              </li>
+              <li>Trace attack steps to Web sources and spot reports that repeat the same claim.</li>
+              <li>Check whether an LLM’s conclusions and confidence match the evidence.</li>
+              <li>Identify the missing details needed to reproduce an incident described on the Web.</li>
+              <li>Verify attack and defense outcomes against system telemetry.</li>
             </ul>
           </div>
         </section>
@@ -314,45 +422,45 @@
           <section id="agenda" class="agenda-section" aria-labelledby="agenda-title">
             <div class="agenda-heading">
               <h2 id="agenda-title">Proposed agenda</h2>
-              <span>180 minutes</span>
+              <span>3 hours, including 30 minutes for Q&amp;A</span>
             </div>
             <table class="schedule" aria-labelledby="agenda-title">
               <thead>
-                <tr><th scope="col">Duration</th><th scope="col">Session</th><th scope="col">Presenter</th></tr>
+                <tr><th scope="col">Elapsed time</th><th scope="col">Session</th><th scope="col">Presenter</th></tr>
               </thead>
               <tbody>
                 <tr>
-                  <td class="duration">10 min</td>
-                  <th scope="row">Introduction and Motivation<span>How a claim in a Web report can shape a defense decision</span></th>
+                  <td class="duration">0:00–0:10<span>10 min</span></td>
+                  <th scope="row">Introduction and Motivation<span>From Web search results to a defense decision</span></th>
                   <td class="speaker">Haokai Ma</td>
                 </tr>
                 <tr>
-                  <td class="duration">35 min</td>
-                  <th scope="row">Grounded Structured Attack Representation<span>Extracting attack steps and resolving conflicts across sources</span></th>
+                  <td class="duration">0:10–0:45<span>35 min</span></td>
+                  <th scope="row">Grounded Structured Attack Representation<span>Tracing attack steps to Web pages and resolving conflicting accounts</span></th>
                   <td class="speaker">Yunshan Ma</td>
                 </tr>
                 <tr>
-                  <td class="duration">35 min</td>
-                  <th scope="row">Faithful Reasoning over Threat Knowledge<span>Attack understanding, confidence calibration and knowledge boundaries</span></th>
+                  <td class="duration">0:45–1:20<span>35 min</span></td>
+                  <th scope="row">Faithful Reasoning over Threat Knowledge<span>Attack dependencies, confidence calibration and evidence retrieval</span></th>
                   <td class="speaker">Haokai Ma</td>
                 </tr>
                 <tr>
-                  <td class="duration">35 min</td>
-                  <th scope="row">Reproducible Attack Scenario Specifications<span>Missing environment details, workflow dependencies and portability across testbeds</span></th>
+                  <td class="duration">1:20–1:55<span>35 min</span></td>
+                  <th scope="row">Reproducible Attack Scenario Specifications<span>Missing Web evidence, scenario dependencies and portability</span></th>
                   <td class="speaker">Anis Yusof</td>
                 </tr>
                 <tr>
-                  <td class="duration">25 min</td>
+                  <td class="duration">1:55–2:20<span>25 min</span></td>
                   <th scope="row">Verifiable Attack–Defense Co-Evolution<span>Reliable evidence, interpretable detection and gains across rounds</span></th>
                   <td class="speaker">Yuhan Meng</td>
                 </tr>
                 <tr>
-                  <td class="duration">10 min</td>
-                  <th scope="row">Integrated Demonstration<span>Following a reported campaign through SysSpear, SysArmor and SysField</span></th>
+                  <td class="duration">2:20–2:30<span>10 min</span></td>
+                  <th scope="row">Integrated Demonstration<span>Checking a reported incident with SysSpear, SysArmor and SysField</span></th>
                   <td class="speaker">Yuhan Meng</td>
                 </tr>
                 <tr>
-                  <td class="duration">30 min</td>
+                  <td class="duration">2:30–3:00<span>30 min</span></td>
                   <th scope="row">Open Questions and Discussion<span>Audience Q&amp;A and open research questions</span></th>
                   <td class="speaker">All four presenters</td>
                 </tr>
@@ -360,13 +468,13 @@
             </table>
           </section>
 
-          <!-- 10 Materials -->
-          <section id="slides" class="availability-card" aria-labelledby="slides-title">
-            <h2 id="slides-title">Slides and materials</h2>
-            <p>We will share the slides, reading list and demonstration materials here
-              before the tutorial, along with links to public datasets and code.</p>
-          </section>
         </div>
+
+        <!-- 10 Materials -->
+        <section id="slides" class="availability-card section-wrap" aria-labelledby="slides-title">
+          <h2 id="slides-title">Slides and materials</h2>
+          <p>Before the tutorial, we will post the slides, reading list and demo materials here, along with links to public datasets and code.</p>
+        </section>
 
         <!-- ========== 11 Organizers：每个 li.person 对应一位组织者 ========== -->
         <section id="organizers" class="organizer-section section-wrap" aria-labelledby="organizers-title">
@@ -504,7 +612,7 @@
             <h2 id="links-title">Important links</h2>
           </div>
           <ul class="resource-links">
-            <li><a href="https://sysevolve.pku.edu.cn/" target="_blank" rel="noopener noreferrer">SysEvolve project website<svg aria-hidden="true"><use href="#external"/></svg></a></li>
+            <li><a href="https://sysevolve.pku.edu.cn/en/" target="_blank" rel="noopener noreferrer">SysEvolve project website (English)<svg aria-hidden="true"><use href="#external"/></svg></a></li>
             <li><a href="https://www2027.thewebconf.org/" target="_blank" rel="noopener noreferrer">The ACM Web Conference 2027<svg aria-hidden="true"><use href="#external"/></svg></a></li>
             <li><a href="https://www2027.thewebconf.org/tutorials/" target="_blank" rel="noopener noreferrer">WWW 2027 call for tutorials<svg aria-hidden="true"><use href="#external"/></svg></a></li>
           </ul>

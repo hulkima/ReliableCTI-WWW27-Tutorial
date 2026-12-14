@@ -1,72 +1,78 @@
-/* Four HTML captions remain at reading size even when the engraving scales. */
+/* Original report-to-range animation, with the site's shared type scale. */
 .threat-visual {
   position:relative;
   isolation:isolate;
   margin:0;
-  color:var(--pine);
-  justify-self:end;
   width:100%;
-  max-width:580px;
-  padding-block:4px 18px;
-  font-size:var(--small);
+  min-width:0;
+  padding:26px 0 0;
+  font-family:var(--sans);
+  font-size:var(--body);
+}
+.threat-visual::before {
+  content:"";position:absolute;inset:0;z-index:-1;
+  background-image:linear-gradient(#356c4310 1px,transparent 1px),linear-gradient(90deg,#356c4310 1px,transparent 1px);
+  background-size:25px 25px;
+  mask-image:radial-gradient(ellipse,#000 35%,transparent 74%);
+  -webkit-mask-image:radial-gradient(ellipse,#000 35%,transparent 74%);
 }
 .threat-illustration {display:block;width:100%;height:auto;overflow:visible}
-.caption {position:absolute;font-weight:540;line-height:1.25;transform:translateX(-50%)}
-.trace,.verify {left:24.5%}
-.reason,.replay {left:72.5%}
-.trace,.reason {top:0}
-.verify,.replay {bottom:0}
 .animation-toggle {
-  position:absolute;
-  left:46.5%;top:49%;
-  width:42px;height:42px;
-  transform:translate(-50%,-50%);
-  border-radius:50%;
-  background:transparent;
-  color:var(--pine);
-  border:1px solid var(--line);
-  cursor:pointer;
-  font:inherit;
-  white-space:nowrap;
-  overflow:hidden;
-  text-indent:120%;
-  transition:background .2s,border-color .2s;
+  position:absolute;z-index:1;right:1.5%;top:0;
+  color:var(--pine);background:#ffffff70;border:1px solid #85a78d90;
+  font:500 var(--small)/1.2 var(--sans);
+  border-radius:5px;padding:5px 10px;cursor:pointer;
 }
-.animation-toggle::before {
-  content:"";display:block;position:absolute;
-  top:50%;left:50%;transform:translate(-50%,-50%);
-  width:11px;height:13px;
-  border-inline:3px solid;
-}
-.animation-toggle[aria-pressed=true]::before {
-  width:0;height:0;
-  border:7px solid transparent;
-  border-left:11px solid;
-  border-right:0;margin-left:1px;
-}
-.animation-toggle:hover {background:var(--mint);border-color:currentColor}
-/* The base drawing is legible at every instant, including reduced motion. */
-@keyframes highlight { 0%,96%,100% {stroke-dashoffset:1} 10%,86% {stroke-dashoffset:0} }
-@keyframes inspect { 0%,22%,47%,100%{transform:scale(1)} 32%{transform:scale(1.32)} }
-@keyframes stack { 0%,44%,73%,100%{transform:translateY(0)} 57%{transform:translateY(-6px)} }
-@keyframes check { 0%,62%,98%,100%{stroke-dashoffset:1} 77%,89%{stroke-dashoffset:0} }
-@keyframes beacon { 0%,10%,83%,100%{opacity:0} 13%,75%{opacity:1} }
-.ink-focus,.ink-check {stroke-dasharray:1;stroke-dashoffset:0}
-.ink-focus {animation:highlight 8s ease-in-out infinite}
-.ink-node {transform-box:fill-box;transform-origin:center;animation:inspect 8s ease-in-out infinite}
-.ink-layer {animation:stack 8s ease-in-out infinite}
-.ink-check {animation:check 8s ease-in-out infinite}
-.travel {animation:beacon 8s linear infinite}
-[data-paused=true] .threat-illustration * {animation-play-state:paused}
-@media (max-width:480px){
-  .threat-visual{padding-block:16px 19px}
-  .animation-toggle{border-color:transparent}
-}
-@media (prefers-reduced-motion:reduce) {
-  .threat-visual:not([data-motion-override=true]) svg * {animation:none}
-  .threat-visual:not([data-motion-override=true]) .travel {display:none}
-}
-@media print {
-  .animation-toggle,.travel {display:none}
-  .threat-illustration * {animation:none}
-}
+.animation-toggle:hover{background:#fff}
+.threat-visual .animation-target{animation-duration:8s;animation-timing-function:ease-out;animation-iteration-count:infinite;animation-fill-mode:both}
+.threat-visual .draw{stroke-dasharray:1;stroke-dashoffset:0}
+.threat-visual[data-paused="true"] .animation-target{animation-play-state:paused}
+.threat-visual .ill-sheet{filter:drop-shadow(0 12px 16px #25432b18)}
+.threat-visual .ill-hl rect{mix-blend-mode:multiply}
+.threat-visual .ill-label{fill:#254a34;font-size:var(--lead);font-weight:700}
+.threat-visual .ill-trace path{fill:none;stroke:#b58b13;stroke-width:1.6;stroke-dasharray:4 5}
+.threat-visual .ill-edges path{fill:none;stroke:#4b805b;stroke-width:2;stroke-linecap:round}
+.threat-visual .ill-nodes circle{fill:#27633f}
+.threat-visual .ill-nodes .core{fill:#f5faf3}
+.threat-visual .ill-node-label text{paint-order:stroke;stroke:var(--page);stroke-width:4px;fill:#355e42;font-weight:600}
+.threat-visual .ill-conf rect{fill:#f3f8ef;stroke:#8eaa7a}
+.threat-visual .ill-conf text{fill:#56723e;font-weight:700;text-anchor:middle}
+.threat-visual .ill-flow{fill:none;stroke:#4b805b;stroke-width:1.8}
+.threat-visual .ill-arrow{fill:#4b805b}
+.threat-visual .ill-spec>rect:first-child{fill:#f8fcf7;stroke:#a7c1ab}
+.threat-visual .ill-spec .k rect{fill:#9bb9a2}
+.threat-visual .ill-spec .v rect{fill:#4b7759}
+.threat-visual .ill-code{fill:#54725c;font-weight:600;font-family:var(--sans)}
+.threat-visual .ill-range .card{fill:#fff;stroke:#afc7b2;stroke-width:.8}
+.threat-visual .ill-range>circle{fill:#bfd5c2}
+.threat-visual .ill-range .ill-code{fill:#54725c}
+.threat-visual .ill-check circle{fill:#ffd84d}
+.threat-visual .ill-check path{fill:none;stroke:#3c603c;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.threat-visual .ill-row{fill:#254b34;font-weight:600}
+.threat-visual .ill-badge circle{fill:#ffd84d}
+.threat-visual .ill-badge text{fill:#254b34;font-weight:700}
+.threat-visual .ill-badge .n{fill:#254b34;text-anchor:middle;font-weight:700}
+@keyframes threat-sequence-1{0%,1.875%{opacity:0} 9.375%,84%{opacity:1} 94%,100%{opacity:0}}
+@keyframes threat-sequence-2{0%,6.25%{opacity:0} 13.75%,84%{opacity:1} 94%,100%{opacity:0}}
+@keyframes threat-sequence-3{0%,11.25%{stroke-dashoffset:1;opacity:1} 20%,84%{stroke-dashoffset:0;opacity:1} 93%{stroke-dashoffset:0;opacity:0} 94%,100%{stroke-dashoffset:1;opacity:0}}
+@keyframes threat-sequence-4{0%,12.5%{stroke-dashoffset:1;opacity:1} 21.25%,84%{stroke-dashoffset:0;opacity:1} 93%{stroke-dashoffset:0;opacity:0} 94%,100%{stroke-dashoffset:1;opacity:0}}
+@keyframes threat-sequence-5{0%,14.375%{stroke-dashoffset:1;opacity:1} 23.125%,84%{stroke-dashoffset:0;opacity:1} 93%{stroke-dashoffset:0;opacity:0} 94%,100%{stroke-dashoffset:1;opacity:0}}
+@keyframes threat-sequence-6{0%,15.625%{stroke-dashoffset:1;opacity:1} 24.375%,84%{stroke-dashoffset:0;opacity:1} 93%{stroke-dashoffset:0;opacity:0} 94%,100%{stroke-dashoffset:1;opacity:0}}
+@keyframes threat-sequence-7{0%,17.5%{stroke-dashoffset:1;opacity:1} 26.25%,84%{stroke-dashoffset:0;opacity:1} 93%{stroke-dashoffset:0;opacity:0} 94%,100%{stroke-dashoffset:1;opacity:0}}
+@keyframes threat-sequence-8{0%,18.75%{opacity:0} 26.25%,84%{opacity:1} 94%,100%{opacity:0}}
+@keyframes threat-sequence-9{0%,21.25%{stroke-dashoffset:1;opacity:1} 30%,84%{stroke-dashoffset:0;opacity:1} 93%{stroke-dashoffset:0;opacity:0} 94%,100%{stroke-dashoffset:1;opacity:0}}
+@keyframes threat-sequence-10{0%,26.25%{opacity:0} 33.75%,84%{opacity:1} 94%,100%{opacity:0}}
+@keyframes threat-sequence-11{0%,23.75%{opacity:0} 31.25%,84%{opacity:1} 94%,100%{opacity:0}}
+@keyframes threat-sequence-12{0%,26.25%{stroke-dashoffset:1;opacity:1} 35%,84%{stroke-dashoffset:0;opacity:1} 93%{stroke-dashoffset:0;opacity:0} 94%,100%{stroke-dashoffset:1;opacity:0}}
+@keyframes threat-sequence-13{0%,28.75%{opacity:0} 36.25%,84%{opacity:1} 94%,100%{opacity:0}}
+@keyframes threat-sequence-14{0%,30%{opacity:0} 37.5%,84%{opacity:1} 94%,100%{opacity:0}}
+@keyframes threat-sequence-15{0%,32.5%{opacity:0} 40%,84%{opacity:1} 94%,100%{opacity:0}}
+@keyframes threat-sequence-16{0%,35%{opacity:0} 42.5%,84%{opacity:1} 94%,100%{opacity:0}}
+@keyframes threat-sequence-17{0%,8.75%{opacity:0} 16.25%,84%{opacity:1} 94%,100%{opacity:0}}
+@keyframes threat-sequence-18{0%,20%{opacity:0} 27.5%,84%{opacity:1} 94%,100%{opacity:0}}
+@keyframes threat-sequence-19{0%,25%{opacity:0} 32.5%,84%{opacity:1} 94%,100%{opacity:0}}
+@keyframes threat-sequence-20{0%,28.75%{opacity:0} 36.25%,84%{opacity:1} 94%,100%{opacity:0}}
+
+@media(prefers-reduced-motion:reduce){.threat-visual:not([data-motion-override="true"]) .animation-target{animation:none;opacity:1;stroke-dashoffset:0}}
+@media(max-width:620px){.threat-visual{padding-top:32px}}
+@media print{.animation-toggle{display:none}.threat-visual .animation-target{animation:none;opacity:1;stroke-dashoffset:0}.threat-visual{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
