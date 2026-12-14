@@ -3,6 +3,29 @@
   const links = [...document.querySelectorAll('.site-header nav a')];
   const sections = links.map(link => document.querySelector(link.hash)).filter(Boolean);
   const header = document.querySelector('.site-header');
+  const toggle = header.querySelector('.menu-toggle');
+  const menu = document.getElementById('sections');
+  const compact = matchMedia('(max-width: 850px)');
+  function openMenu(open) {
+    toggle.hidden = !compact.matches;
+    toggle.setAttribute('aria-expanded', String(open));
+    menu.hidden = compact.matches && !open;
+  }
+  openMenu(false);
+  compact.addEventListener('change', () => openMenu(false));
+  toggle.addEventListener('click', () => openMenu(menu.hidden));
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && compact.matches && !menu.hidden) {
+      openMenu(false);
+      toggle.focus();
+    }
+  });
+  document.addEventListener('click', e => {
+    if (!toggle.contains(e.target)) openMenu(false);
+  });
+  header.addEventListener('focusout', e => {
+    if (e.relatedTarget && !header.contains(e.relatedTarget)) openMenu(false);
+  });
   let framePending = false;
   let anchorTimer;
   let followingAnchor = false;
@@ -43,9 +66,13 @@
   const button = illustration?.querySelector('.animation-toggle');
   if (!button) return;
   const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const drawing = illustration.querySelector('svg');
   function setPaused(paused) {
     illustration.dataset.paused = String(paused);
-    button.textContent = paused ? 'Play animation' : 'Pause animation';
+    if (paused) drawing.pauseAnimations?.();
+    else drawing.unpauseAnimations?.();
+    button.title = paused ? 'Play animation' : 'Pause animation';
+    button.textContent = button.title;
     button.setAttribute('aria-pressed', String(paused));
   }
   setPaused(motionPreference.matches);
