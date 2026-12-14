@@ -10,7 +10,7 @@
 :root {
   --small:1rem; --body:1.25rem; --lead:1.625rem; --section:2.375rem; --title:4rem;
   --sans:"Source Sans 3",system-ui,sans-serif;
-  --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
+  --serif:Charter,"Bitstream Charter","Sitka Text",Georgia,"Times New Roman",serif;
   --page:#faf9f6; --ink:#232622; --muted:#555953; --line:#d7d9d1;
   --pine:#164c3a; --mint:#e1eee2; --gold:#edc35d;
   --wrap:1136px; --gutter:clamp(20px,5.8vw,84px); --nav:82px;
@@ -23,10 +23,10 @@ html {scroll-padding-top:calc(var(--nav) + 12px);-webkit-text-size-adjust:100%}
 body{margin:0;color:var(--ink);background:var(--page);font:400 var(--body)/1.58 var(--sans)}
 [hidden]{display:none!important}
 h1,h2,h3,p,ul,ol,dl,dd,figure{padding:0;margin:0}
-h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.18;text-wrap:balance}
-h1{font-size:var(--title);line-height:1.1;letter-spacing:-.033em}
-h2{font-size:var(--section);letter-spacing:-.034em}
-h3{font-size:var(--lead);letter-spacing:-.023em}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.2;text-wrap:balance}
+h1{font-size:var(--title);line-height:1.1;letter-spacing:-.01em}
+h2{font-size:var(--section);letter-spacing:.005em}
+h3{font-size:var(--lead)}
 p{max-width:68ch;text-wrap:pretty}
 a{color:var(--pine);text-underline-offset:.19em;text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:2px}
@@ -74,10 +74,10 @@ nav svg,.site-header svg,.resource-links svg{width:20px;height:20px;fill:none;st
 .affiliation-strip p{font-size:var(--small);color:var(--muted)}
 .university-logos{flex:auto;gap:clamp(22px,5.2vw,76px);justify-content:center}
 .university-logos a{min-width:0}
-.university-logos img{mix-blend-mode:multiply}
-.university-logos a:first-child{width:147px}
+.university-logos img{width:100%;height:auto}
+.university-logos a:first-child{width:129px}
 .university-logos a:nth-child(2){width:202px}
-.university-logos a:last-child{width:144px}
+.university-logos a:last-child{width:168px}
 
 /* A shared heading column keeps the article measure comfortable. */
 .body-surface{background:#fffefa;border-block:1px solid var(--line)}
@@ -85,6 +85,13 @@ nav svg,.site-header svg,.resource-links svg{width:20px;height:20px;fill:none;st
 .body-surface>.section-wrap+.section-wrap{border-top:1px solid var(--line)}
 .split-section,.links-section,.availability-card{
   display:grid;grid-template-columns:var(--rail) minmax(0,1fr);gap:var(--column-gap);align-items:center;
+}
+/* Center stand-alone labels, and leave the last line of prose natural. */
+.section-heading,.availability-card h2,.demo-copy h3{text-align:center}
+.reading-copy p,.overview-body p,.learning-section p,.outcome-copy li,
+.availability-card p,.schedule tbody th span{
+  text-align:justify;text-align-last:start;text-justify:inter-word;text-wrap:pretty;
+  -webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:10 4 4;
 }
 .reading-copy p+p{margin-top:.8em}
 .reading-copy strong{color:var(--pine);font-weight:590}
@@ -107,7 +114,7 @@ nav svg,.site-header svg,.resource-links svg{width:20px;height:20px;fill:none;st
 @media(max-width:900px){.overview-section .section-intro{margin-bottom:22px}}
 .stages{list-style:none;counter-reset:chapter}
 .stage{counter-increment:chapter;position:relative;padding-left:46px}
-.stage::before{content:counter(chapter,decimal-leading-zero);font:400 var(--lead)/1.18 var(--serif);color:var(--pine);position:absolute;left:0;top:0;letter-spacing:-.04em;font-variant-numeric:lining-nums}
+.stage::before{content:counter(chapter,decimal-leading-zero);font:400 var(--lead)/1.2 var(--serif);color:var(--pine);position:absolute;left:0;top:0;font-variant-numeric:lining-nums}
 .stage+.stage{margin-top:28px}
 .stage h3,.demo-copy h3{margin-bottom:9px}
 .demo-copy{margin-top:31px;background:#eef3eb;padding:24px 30px;border-radius:12px}
@@ -132,9 +139,9 @@ nav svg,.site-header svg,.resource-links svg{width:20px;height:20px;fill:none;st
 .schedule th,.schedule td{padding:21px 20px 21px 0;text-align:left;vertical-align:middle;border-bottom:1px solid var(--line)}
 .schedule th:last-child,.schedule td:last-child{padding-right:0}
 .schedule thead th{font-weight:540;padding-block:12px;border-color:var(--ink);color:var(--muted);font-size:var(--small)}
-.schedule .duration{width:18%;font-variant-numeric:tabular-nums;white-space:nowrap}
+.schedule .duration{width:14%;font-variant-numeric:tabular-nums;white-space:nowrap}
 .schedule tbody th{font-weight:590}
-.schedule .duration span,.schedule th span{display:block;color:var(--muted);font-size:var(--small);line-height:1.5;font-weight:400;margin-top:4px}
+.schedule th span{display:block;color:var(--muted);font-size:var(--small);line-height:1.5;font-weight:400;margin-top:4px}
 .schedule .speaker{width:21%;white-space:nowrap}
 .schedule tbody tr:last-child :is(td,th){border-bottom:0}
 @media(min-width:701px){
@@ -192,10 +199,12 @@ nav svg,.site-header svg,.resource-links svg{width:20px;height:20px;fill:none;st
   .event-meta dd{font-size:var(--small)}
   .event-meta dd{margin-top:3px}
   .hero .threat-visual{justify-self:center;max-width:510px}
-  .affiliation-strip{flex-direction:column;align-items:flex-start;gap:18px}
+  .affiliation-strip{flex-direction:column;align-items:center;gap:18px}
   .university-logos{width:100%;justify-content:space-around}
   .split-section,.learning-section,.links-section,.availability-card{grid-template-columns:1fr;gap:22px}
   .learning-section{gap:34px}
+  .body-surface h2{text-align:center}
+  .agenda-heading{flex-direction:column;justify-content:center;text-align:center;gap:6px}
   .reading-copy,.overview-body{max-width:none}
   .schedule .speaker{white-space:normal}
   .people-grid{gap:40px 18px}
@@ -223,7 +232,6 @@ nav svg,.site-header svg,.resource-links svg{width:20px;height:20px;fill:none;st
   .schedule tbody th{grid-column:1/-1;grid-row:2}
   .schedule .duration,.schedule .speaker{font-size:var(--small);margin-bottom:7px;line-height:1.3}
   .schedule .duration{color:var(--pine);font-weight:620;border-right:1px solid var(--line);padding-right:16px}
-  .schedule tbody .duration span{display:none}
   .schedule tbody tr:last-child{border-bottom:0;padding-bottom:0}
   .schedule .speaker{grid-column:2;grid-row:1}
   .site-footer{flex-direction:column;align-items:flex-start;padding-block:34px}
@@ -238,6 +246,7 @@ nav svg,.site-header svg,.resource-links svg{width:20px;height:20px;fill:none;st
   .university-logos{gap:19px}
   .affiliation-strip{padding:20px 0}
   .stage{padding-left:37px}
+  .stage p{margin-left:-37px}
   .stage+.stage{margin-top:28px}
   .people-grid{justify-content:flex-start;gap:28px;margin-top:30px}
   .person,.person:last-child{flex:1 0 100%;display:grid;grid-template-columns:92px 1fr;text-align:left;column-gap:20px;align-items:start}
@@ -254,6 +263,12 @@ nav svg,.site-header svg,.resource-links svg{width:20px;height:20px;fill:none;st
   .wordmark{gap:12px}
   .wordmark-caption{padding-left:12px}
   .event-meta>div{grid-template-columns:100px 1fr}
+}
+@media(max-width:380px){
+  .stage h3,.stage::before{font-size:var(--body)}
+  .stage h3{font-weight:600}
+  .stage{padding-left:32px}
+  .stage p{margin-left:-32px}
 }
 @media(max-width:385px){
   .hero-subtitle{font-size:var(--small);font-weight:490;line-height:1.45;letter-spacing:0}

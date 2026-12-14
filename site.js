@@ -1,4 +1,4 @@
-/* Optional navigation and animation controls. All tutorial content works without JavaScript. */
+/* Responsive navigation. All tutorial content works without JavaScript. */
 (() => {
   const links = [...document.querySelectorAll('.site-header nav a')];
   const sections = links.map(link => document.querySelector(link.hash)).filter(Boolean);
@@ -58,31 +58,4 @@
   window.addEventListener('resize', update);
   document.fonts.ready.then(update);
   update();
-})();
-
-// Automatic looping is CSS-driven. The control also supports reduced-motion visitors.
-(() => {
-  const illustration = document.querySelector('.threat-visual');
-  const button = illustration?.querySelector('.animation-toggle');
-  if (!button) return;
-  const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const drawing = illustration.querySelector('svg');
-  function setPaused(paused) {
-    illustration.dataset.paused = String(paused);
-    if (paused) drawing.pauseAnimations?.();
-    else drawing.unpauseAnimations?.();
-    button.title = paused ? 'Play animation' : 'Pause animation';
-    button.textContent = button.title;
-    button.setAttribute('aria-pressed', String(paused));
-  }
-  setPaused(motionPreference.matches);
-  button.hidden = false;
-  button.addEventListener('click', () => {
-    illustration.dataset.motionOverride = 'true';
-    setPaused(illustration.dataset.paused !== 'true');
-  });
-  motionPreference.addEventListener('change', event => {
-    delete illustration.dataset.motionOverride;
-    setPaused(event.matches);
-  });
 })();

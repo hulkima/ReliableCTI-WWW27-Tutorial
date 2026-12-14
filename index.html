@@ -19,9 +19,9 @@
       type="font/woff2"
       crossorigin
     >
-    <link rel="stylesheet" href="styles.css?v=web-1215c">
-    <link rel="stylesheet" href="animation.css?v=web-1215c">
-    <script src="site.js?v=web-1215c" defer></script>
+    <link rel="stylesheet" href="styles.css?v=layout-1215d">
+    <link rel="stylesheet" href="animation.css?v=layout-1215d">
+    <script src="site.js?v=layout-1215d" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -86,10 +86,7 @@
             </div>
 
             <!-- 04. Web report, attack graph, scenario and range -->
-            <figure class="threat-visual" data-paused="false" aria-label="Animated tutorial workflow">
-              <button class="animation-toggle" type="button" aria-pressed="false" hidden>
-                Pause animation
-              </button>
+            <figure class="threat-visual" aria-label="Animated tutorial workflow">
               <svg
                 viewBox="0 0 640 470"
                 class="threat-illustration"
@@ -295,10 +292,10 @@
                 aria-label="National University of Singapore"
               >
                 <img
-                  src="assets/logos/nus.gif"
+                  src="assets/logos/nus.png"
                   alt="National University of Singapore"
-                  width="208"
-                  height="105"
+                  width="1024"
+                  height="473"
                 >
               </a>
               <a
@@ -354,22 +351,22 @@
           <div class="overview-body">
             <ol class="stages">
               <li class="stage">
-                <h3>Traceable attack representations</h3>
+                <h3>Traceable attack graphs</h3>
                 <p>Which passage or image supports each step in an attack graph?
                   We trace claims across Web pages and check whether reports cite a common source.</p>
               </li>
               <li class="stage">
-                <h3>Faithful reasoning over threat knowledge</h3>
+                <h3>Faithful LLM reasoning</h3>
                 <p>When should an LLM answer, search again or abstain?
                   We test its grasp of attack sequences and whether its confidence tracks accuracy.</p>
               </li>
               <li class="stage">
-                <h3>Reproducible attack scenario specifications</h3>
-                <p>What would another team need to reproduce the scenario?
-                  We separate the conditions stated in Web reports from assumptions about the test environment.</p>
+                <h3>Reproducible scenarios</h3>
+                <p>Could another team reproduce the scenario?
+                  We distinguish conditions stated in Web reports from assumptions about the test environment.</p>
               </li>
               <li class="stage">
-                <h3>Verifiable <span style="white-space:nowrap">attack–defense</span> co-evolution</h3>
+                <h3>Verifiable co-evolution</h3>
                 <p>Did either agent improve? We check each outcome against system telemetry and test whether gains persist against new opponents.</p>
               </li>
             </ol>
@@ -426,41 +423,41 @@
             </div>
             <table class="schedule" aria-labelledby="agenda-title">
               <thead>
-                <tr><th scope="col">Elapsed time</th><th scope="col">Session</th><th scope="col">Presenter</th></tr>
+                <tr><th scope="col">Duration</th><th scope="col">Session</th><th scope="col">Presenter</th></tr>
               </thead>
               <tbody>
                 <tr>
-                  <td class="duration">0:00–0:10<span>10 min</span></td>
+                  <td class="duration">10 min</td>
                   <th scope="row">Introduction and Motivation<span>From Web search results to a defense decision</span></th>
                   <td class="speaker">Haokai Ma</td>
                 </tr>
                 <tr>
-                  <td class="duration">0:10–0:45<span>35 min</span></td>
+                  <td class="duration">35 min</td>
                   <th scope="row">Grounded Structured Attack Representation<span>Tracing attack steps to Web pages and resolving conflicting accounts</span></th>
                   <td class="speaker">Yunshan Ma</td>
                 </tr>
                 <tr>
-                  <td class="duration">0:45–1:20<span>35 min</span></td>
+                  <td class="duration">35 min</td>
                   <th scope="row">Faithful Reasoning over Threat Knowledge<span>Attack dependencies, confidence calibration and evidence retrieval</span></th>
                   <td class="speaker">Haokai Ma</td>
                 </tr>
                 <tr>
-                  <td class="duration">1:20–1:55<span>35 min</span></td>
+                  <td class="duration">35 min</td>
                   <th scope="row">Reproducible Attack Scenario Specifications<span>Missing Web evidence, scenario dependencies and portability</span></th>
                   <td class="speaker">Anis Yusof</td>
                 </tr>
                 <tr>
-                  <td class="duration">1:55–2:20<span>25 min</span></td>
+                  <td class="duration">25 min</td>
                   <th scope="row">Verifiable Attack–Defense Co-Evolution<span>Reliable evidence, interpretable detection and gains across rounds</span></th>
                   <td class="speaker">Yuhan Meng</td>
                 </tr>
                 <tr>
-                  <td class="duration">2:20–2:30<span>10 min</span></td>
+                  <td class="duration">10 min</td>
                   <th scope="row">Integrated Demonstration<span>Checking a reported incident with SysSpear, SysArmor and SysField</span></th>
                   <td class="speaker">Yuhan Meng</td>
                 </tr>
                 <tr>
-                  <td class="duration">2:30–3:00<span>30 min</span></td>
+                  <td class="duration">30 min</td>
                   <th scope="row">Open Questions and Discussion<span>Audience Q&amp;A and open research questions</span></th>
                   <td class="speaker">All four presenters</td>
                 </tr>
@@ -612,7 +609,7 @@
             <h2 id="links-title">Important links</h2>
           </div>
           <ul class="resource-links">
-            <li><a href="https://sysevolve.pku.edu.cn/en/" target="_blank" rel="noopener noreferrer">SysEvolve project website (English)<svg aria-hidden="true"><use href="#external"/></svg></a></li>
+            <li><a href="https://sysevolve.pku.edu.cn/en/" target="_blank" rel="noopener noreferrer">SysEvolve project website<svg aria-hidden="true"><use href="#external"/></svg></a></li>
             <li><a href="https://www2027.thewebconf.org/" target="_blank" rel="noopener noreferrer">The ACM Web Conference 2027<svg aria-hidden="true"><use href="#external"/></svg></a></li>
             <li><a href="https://www2027.thewebconf.org/tutorials/" target="_blank" rel="noopener noreferrer">WWW 2027 call for tutorials<svg aria-hidden="true"><use href="#external"/></svg></a></li>
           </ul>
