@@ -2,6 +2,19 @@
   "retrieved_on": "2026-10-16",
   "assets": [
     {
+      "file": "nus.png",
+      "institution": "National University of Singapore",
+      "retrieved_on": "2026-12-15",
+      "source_url": "https://aisingapore.org/wp-content/uploads/2022/09/National_University_of_Singapore_logo_NUS-1024x473-1.png",
+      "source_page": "https://aisingapore.org/",
+      "brand_guidelines": "https://nus.edu.sg/identity/elements-of-the-nus-logo",
+      "format": "PNG",
+      "width": 1024,
+      "height": 473,
+      "background": "transparent",
+      "notes": "Full-colour horizontal signature as published by AI Singapore. This replaces nus.gif on the tutorial page."
+    },
+    {
       "file": "nus.gif",
       "institution": "National University of Singapore",
       "source_url": "https://www.comp.nus.edu.sg/~cs3202/nus-logo.gif",
