@@ -8,9 +8,9 @@
     <meta name="theme-color" content="#f3f7f0">
     <meta
       name="description"
-      content="From Reports, Beyond Reports: Trustworthy Cyber Defense with Large Language Models and Web Threat Intelligence. A tutorial proposal for WWW 2027 in Dublin, Ireland."
+      content="From Reports, Beyond Reports: Reliable Cyber Defense with Large Language Models and Web Threat Intelligence. A tutorial proposal for WWW 2027 in Dublin, Ireland."
     >
-    <title>From Reports, Beyond Reports | WWW 2027 Tutorial Proposal</title>
+    <title>From Reports, Beyond Reports | Reliable Cyber Defense · WWW 2027</title>
     <link rel="icon" href="assets/logos/www2027.png" type="image/png">
     <link
       rel="preload"
@@ -19,7 +19,7 @@
       type="font/woff2"
       crossorigin
     >
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=www27-1214">
     <link rel="stylesheet" href="animation.css">
     <script src="site.js" defer></script>
   </head>
@@ -37,7 +37,7 @@
             width="1001"
             height="398"
           >
-          <span class="wordmark-caption">WWW 2027<span>Tutorial</span><span class="header-status">In submission</span></span>
+          <span class="wordmark-caption">WWW 2027<span>Tutorial</span><span class="header-status">Proposal</span></span>
         </a>
         <nav aria-label="Main navigation">
           <a href="#abstract">Abstract</a>
@@ -55,17 +55,17 @@
         <!-- ========== 03 首屏内容：标题、投稿状态和会议信息 ========== -->
         <section class="hero section-wrap" id="top" aria-labelledby="hero-title">
           <div class="hero-context">
-            <p>A tutorial proposal for The ACM Web Conference 2027</p>
-            <span class="submission-status"><i aria-hidden="true"></i>In submission</span>
+            <p>The ACM Web Conference 2027</p>
+            <span class="submission-status"><i aria-hidden="true"></i>Tutorial proposal</span>
           </div>
           <h1 id="hero-title">From Reports, Beyond Reports</h1>
           <div class="hero-feature">
             <div class="hero-details">
-              <p class="hero-subtitle">Trustworthy Cyber Defense with <span class="keep-together">Large Language Models</span> and Web Threat Intelligence</p>
+              <p class="hero-subtitle">Reliable Cyber Defense with <br>Large Language Models and Web Threat Intelligence</p>
               <dl class="event-meta">
                 <div>
                   <dt>When</dt>
-                  <dd>10–14 May 2027<span>Conference dates · Tutorial day to be announced</span></dd>
+                  <dd>10–14 May 2027<span>Tutorial days · 10–11 May</span></dd>
                 </div>
                 <div>
                   <dt>Where</dt>
@@ -73,7 +73,7 @@
                 </div>
                 <div>
                   <dt>Format</dt>
-                  <dd>Half-day, 3 hours<span>Proposed lectures, demonstration, and Q&amp;A</span></dd>
+                  <dd>Half-day · 3 hours<span>Lectures, a SysEvolve demonstration and Q&amp;A</span></dd>
                 </div>
               </dl>
             </div>
@@ -324,23 +324,24 @@
         >
           <div class="section-heading">
             <h2 id="abstract-title">Abstract</h2>
-            <p>From Web evidence<br>to trustworthy defense.</p>
+            <p>From Web reports<br>to reliable cyber defense.</p>
           </div>
           <div class="reading-copy">
             <p>
-              Threat reports published on the Web, such as vendor blogs, security advisories, and
-              incident write-ups, are where defenders first learn how an attack unfolds. Large
-              language models (LLMs) can now read these reports at scale, but what they produce
-              feeds directly into defense decisions. A fluent answer is not enough: every step from
-              report to action has to be trustworthy.
+              Vendor blogs, security advisories and social media posts are major sources of
+              cyber threat intelligence (CTI). When reports disagree, a large language model
+              (LLM) may confidently describe an attack step that no source supports. If that
+              step enters a detection rule, analysts may face false alarms or miss an intrusion.
+              How can defenders tell which claims they can rely on?
             </p>
             <p>
-              This tutorial follows threat knowledge from reports to defense and beyond, organized
-              around four properties: traceable knowledge, faithful reasoning, reproducible
-              scenarios, and verifiable outcomes. For each stage, we survey representative methods,
-              benchmarks, and the gaps that remain open, and show how its output becomes the input
-              of the next stage. The tutorial closes with an integrated demonstration and a
-              discussion of open questions.
+              This tutorial follows a reported campaign from the Web to a cyber range, a controlled
+              environment for testing defenses. We examine traceability and faithfulness by linking
+              attack steps to their sources and checking whether the evidence supports an LLM’s
+              conclusions. We then turn to reproducibility and verifiability. What details would
+              another team need to reproduce the scenario? Which system events would confirm that
+              a defense worked? We compare methods and benchmarks at each stage and demonstrate
+              the full process in SysEvolve.
             </p>
           </div>
         </section>
@@ -359,7 +360,7 @@
                 <span>Starts with</span>
                 <strong>Web threat reports</strong>
               </div>
-              <p>Original cyber threat intelligence (CTI) reports</p>
+              <p>Vendor blogs, security advisories and social media posts</p>
             </div>
             <ol class="stages">
 
@@ -375,10 +376,10 @@
                   <span>Traceable</span>
                 </h3>
                 <p class="stage-topic">Structured attack representation</p>
-                <p class="stage-question">Can extracted attack knowledge be traced back to its sources?</p>
+                <p class="stage-question">Which passage or image supports each attack step when Web reports disagree?</p>
                 <div class="stage-output">
                   <span>Passes on</span>
-                  <p>Attack representations with source-linked evidence</p>
+                  <p>An attack graph linking each step to its sources</p>
                 </div>
               </li>
 
@@ -387,7 +388,7 @@
                 <div class="stage-step" aria-hidden="true">
                   <span class="stage-marker">2</span>
                   <span class="stage-connector">
-                    <span>Hypotheses</span>
+                    <span>Judgments</span>
                   </span>
                 </div>
                 <h3>
@@ -395,11 +396,11 @@
                 </h3>
                 <p class="stage-topic">Reasoning over threat knowledge</p>
                 <p class="stage-question">
-                  Do LLM judgments stay faithful to what the threat reports support?
+                  When should an LLM answer, seek more evidence or abstain?
                 </p>
                 <div class="stage-output">
                   <span>Passes on</span>
-                  <p>Reasoning conclusions, uncertainty, and hypotheses to be tested</p>
+                  <p>Judgments with calibrated confidence and explicit limits</p>
                 </div>
               </li>
 
@@ -416,12 +417,11 @@
                 </h3>
                 <p class="stage-topic">Attack scenario specifications</p>
                 <p class="stage-question">
-                  Can the environment an attack needs be specified precisely enough to re-enact the
-                  attack?
+                  What must a scenario specify so another team can reproduce it on a different testbed?
                 </p>
                 <div class="stage-output">
                   <span>Passes on</span>
-                  <p>Environment requirements and attack scenario specifications</p>
+                  <p>A specification separating reported facts from assumptions</p>
                 </div>
               </li>
 
@@ -435,15 +435,22 @@
                 </h3>
                 <p class="stage-topic">Attack–defense co-evolution</p>
                 <p class="stage-question">
-                  When attack and defense agents evolve against each other, can each confrontation’s
-                  outcome be verified rather than self-reported?
+                  Can system telemetry verify what happened and show whether either agent improved against new opponents?
                 </p>
                 <div class="stage-output">
                   <span>Delivers</span>
-                  <p>Range-based execution, outcome verification, and iterative improvement</p>
+                  <p>Verified outcomes and measured gains across rounds</p>
                 </div>
               </li>
             </ol>
+          </div>
+          <div class="demo-copy">
+            <h3>Integrated demonstration</h3>
+            <p>What if one agent reports accessing a database while the other claims it blocked the
+              same request? In <a href="https://arxiv.org/abs/2608.15012" target="_blank" rel="noopener noreferrer">SysEvolve</a>,
+              SysSpear replays a reported campaign and SysArmor monitors it. SysField uses system
+              telemetry to check the two claims independently. We then examine whether improvements
+              persist against new opponents.</p>
           </div>
         </section>
 
@@ -455,9 +462,8 @@
             <section class="audience-copy" aria-labelledby="audience-title">
               <h2 id="audience-title">Target audience</h2>
               <p>
-                Researchers, graduate students, and practitioners in Web information retrieval,
-                natural language processing, and cybersecurity who want to use LLMs to turn Web
-                threat reports into actionable security knowledge.
+                This tutorial is for researchers, graduate students and practitioners in Web information
+                retrieval, natural language processing and cybersecurity who use LLMs to analyze Web threat reports.
               </p>
             </section>
 
@@ -465,8 +471,7 @@
             <section class="prerequisites-copy" aria-labelledby="prerequisites-title">
               <h2 id="prerequisites-title">Prerequisites</h2>
               <p>
-                Basic familiarity with LLMs. Essential security concepts will be introduced during
-                the tutorial.
+                We assume basic familiarity with LLMs and introduce the security concepts needed to follow the examples.
               </p>
             </section>
           </div>
@@ -477,49 +482,87 @@
             <ul>
               <li>
                 <span aria-hidden="true">✓</span>
-                <p>Construct traceable attack representations from heterogeneous Web sources.</p>
+                <p>Build attack representations grounded in evidence from multiple Web sources.</p>
               </li>
               <li>
                 <span aria-hidden="true">✓</span>
-                <p>Assess the reliability of LLM reasoning over threat knowledge.</p>
+                <p>Check whether an LLM’s conclusions and confidence match the evidence.</p>
               </li>
               <li>
                 <span aria-hidden="true">✓</span>
-                <p>Translate threat knowledge into reproducible attack scenarios.</p>
+                <p>Identify the assumptions needed to reproduce a reported scenario.</p>
               </li>
               <li>
                 <span aria-hidden="true">✓</span>
-                <p>Evaluate the evidence behind attack–defense outcomes.</p>
+                <p>Use system telemetry to verify attack and defense outcomes.</p>
               </li>
             </ul>
           </div>
         </section>
         <div class="availability-section section-wrap">
 
-          <!-- ========== 09 Agenda：日程尚未公布 ========== -->
-          <section id="agenda" class="availability-card" aria-labelledby="agenda-title">
-            <div class="availability-top">
-              <span class="resource-icon">
-                <svg aria-hidden="true">
-                  <use href="#calendar"/>
-                </svg>
-              </span>
-              <h2 id="agenda-title">Agenda</h2>
+          <!-- 09 Proposed schedule from Table 1. Durations include the discussion. -->
+          <section id="agenda" class="agenda-section" aria-labelledby="agenda-title">
+            <div class="agenda-heading">
+              <h2 id="agenda-title">Proposed agenda</h2>
+              <span>180 minutes</span>
             </div>
-            <span class="status-badge">Coming soon</span>
+            <table class="schedule" aria-labelledby="agenda-title">
+              <thead>
+                <tr><th scope="col">Duration</th><th scope="col">Session</th><th scope="col">Presenter</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="duration">10 min</td>
+                  <th scope="row">Introduction and Motivation<span>How a claim in a Web report can shape a defense decision</span></th>
+                  <td class="speaker">Haokai Ma</td>
+                </tr>
+                <tr>
+                  <td class="duration">35 min</td>
+                  <th scope="row">Grounded Structured Attack Representation<span>Extracting attack steps and resolving conflicts across sources</span></th>
+                  <td class="speaker">Yunshan Ma</td>
+                </tr>
+                <tr>
+                  <td class="duration">35 min</td>
+                  <th scope="row">Faithful Reasoning over Threat Knowledge<span>Attack understanding, confidence calibration and knowledge boundaries</span></th>
+                  <td class="speaker">Haokai Ma</td>
+                </tr>
+                <tr>
+                  <td class="duration">35 min</td>
+                  <th scope="row">Reproducible Attack Scenario Specifications<span>Missing environment details, workflow dependencies and portability across testbeds</span></th>
+                  <td class="speaker">Anis Yusof</td>
+                </tr>
+                <tr>
+                  <td class="duration">25 min</td>
+                  <th scope="row">Verifiable Attack–Defense Co-Evolution<span>Reliable evidence, interpretable detection and gains across rounds</span></th>
+                  <td class="speaker">Yuhan Meng</td>
+                </tr>
+                <tr>
+                  <td class="duration">10 min</td>
+                  <th scope="row">Integrated Demonstration<span>Following a reported campaign through SysSpear, SysArmor and SysField</span></th>
+                  <td class="speaker">Yuhan Meng</td>
+                </tr>
+                <tr>
+                  <td class="duration">30 min</td>
+                  <th scope="row">Open Questions and Discussion<span>Audience Q&amp;A and open research questions</span></th>
+                  <td class="speaker">All four presenters</td>
+                </tr>
+              </tbody>
+            </table>
           </section>
 
-          <!-- ========== 10 Slides：幻灯片与材料尚未公布 ========== -->
+          <!-- 10 Materials -->
           <section id="slides" class="availability-card" aria-labelledby="slides-title">
             <div class="availability-top">
               <span class="resource-icon">
-                <svg aria-hidden="true">
-                  <use href="#presentation"/>
-                </svg>
+                <svg aria-hidden="true"><use href="#presentation"/></svg>
               </span>
-              <h2 id="slides-title">Slides and materials</h2>
+              <div>
+                <h2 id="slides-title">Slides and materials</h2>
+                <p>We will share the slides, reading list and demonstration materials here
+                  before the tutorial, along with links to public datasets and code.</p>
+              </div>
             </div>
-            <span class="status-badge">Coming soon</span>
           </section>
         </div>
 
@@ -555,6 +598,7 @@
                 <span class="initials" aria-hidden="true">YM</span>
               </div>
               <h3>Yuhan Meng</h3>
+              <p class="person-role">Ph.D. Student</p>
               <p class="person-affiliation">Peking University</p>
             </li>
 
@@ -605,7 +649,7 @@
               <div class="portrait">
                 <img
                   class="portrait-liang"
-                  src="assets/people/zhenkai-liang.webp"
+                  src="assets/people/zhenkai-liang.webp?v=homepage"
                   alt="Zhenkai Liang"
                   width="128"
                   height="128"
@@ -630,7 +674,7 @@
               <div class="portrait">
                 <img
                   class="portrait-chang"
-                  src="assets/people/ee-chien-chang.webp"
+                  src="assets/people/ee-chien-chang.webp?v=homepage"
                   alt="Ee-Chien Chang"
                   width="128"
                   height="128"
@@ -661,24 +705,11 @@
             <li>
               <span class="resource-name">
                 <span class="resource-icon">
-                  <svg aria-hidden="true">
-                    <use href="#presentation"/>
-                  </svg>
+                  <svg aria-hidden="true"><use href="#book"/></svg>
                 </span>
-                <span>Tutorial slides</span>
+                <span>SysEvolve paper</span>
               </span>
-              <span class="status-badge">Coming soon</span>
-            </li>
-            <li>
-              <span class="resource-name">
-                <span class="resource-icon">
-                  <svg aria-hidden="true">
-                    <use href="#book"/>
-                  </svg>
-                </span>
-                <span>Reading list</span>
-              </span>
-              <span class="status-badge">Coming soon</span>
+              <a href="https://arxiv.org/abs/2608.15012" target="_blank" rel="noopener noreferrer">View on arXiv<svg aria-hidden="true"><use href="#external"/></svg></a>
             </li>
             <li>
               <span class="resource-name">
@@ -700,7 +731,7 @@
                 </span>
                 <span>WWW 2027 tutorials</span>
               </span>
-              <a href="https://www2027.thewebconf.org/tutorials/" target="_blank" rel="noopener noreferrer">Tutorial information<svg aria-hidden="true"><use href="#external"/></svg></a>
+              <a href="https://www2027.thewebconf.org/tutorials/" target="_blank" rel="noopener noreferrer">Call for tutorials<svg aria-hidden="true"><use href="#external"/></svg></a>
             </li>
           </ul>
         </section>
