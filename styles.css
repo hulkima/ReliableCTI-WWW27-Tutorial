@@ -8,7 +8,7 @@
 
 /* One shared scale. Smaller screens use the same steps. */
 :root {
-  --small:1rem; --body:1.25rem; --lead:1.625rem; --section:2.375rem; --title:4.25rem;
+  --small:1rem; --body:1.25rem; --lead:1.625rem; --section:2.375rem; --title:4rem;
   --sans:"Source Sans 3",system-ui,sans-serif;
   --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
   --page:#faf9f6; --ink:#232622; --muted:#555953; --line:#d7d9d1;
@@ -149,11 +149,13 @@ nav svg,.site-header svg,.resource-links svg{width:20px;height:20px;fill:none;st
   .event-meta{margin-top:24px}
 }
 @media (max-width:1000px){
-  h1{font-size:var(--section)}
   .affiliation-strip{gap:40px}
   .university-logos{gap:32px}
   .people-grid{gap:42px 22px}
   .person{flex-basis:calc(25% - 17px)}
+}
+@media (max-width:945px){
+  h1{font-size:var(--section)}
 }
 @media (max-width:900px){
   .hero-feature{grid-template-columns:1fr;gap:38px;margin-top:20px}
